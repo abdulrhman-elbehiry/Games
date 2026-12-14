@@ -1,4 +1,4 @@
-# Board Games Framework (C++)
+# Board Games Framework (C++) 
 
 A console-based collection of board games built on a reusable, template-based C++ framework. Each game extends the shared base classes, so adding a new game only requires defining its board rules and player logic.
 
