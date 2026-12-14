@@ -68,7 +68,7 @@ void play_FourInARow() {
 int main() {
     while (true) {
         std::cout << "\n==============================\n"
-            << "   zo2la Board Games Menu\n"
+            << "    Board Games Menu\n"
             << "==============================\n"
             << "1. XO Classic Game (3x3)\n"
             << "2. SUS Game (3x3)\n"
